@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+<meta charset="utf-8">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<title>Nuevo Usuario</title>
+
+</head>
+
+<body>
+
+<div class="container mt-4">
+
+<div class="card">
+
+<div class="card-header">
+Nuevo Registro
+</div>
+
+<div class="card-body">
+
+<form action="/save" method="POST">
+
+<div class="mb-3">
+
+<label>Usuario</label>
+
+<input type="text" name="user" class="form-control">
+
+</div>
+
+<div class="mb-3">
+
+<label>Rol</label>
+
+<select name="rol" class="form-select">
+
+<option value="admin">Admin</option>
+<option value="data entry">Data Entry</option>
+
+</select>
+
+</div>
+
+<button class="btn btn-primary">Guardar</button>
+
+<a href="/" class="btn btn-secondary">Cancelar</a>
+
+</form>
+
+</div>
+</div>
+</div>
+
+</body>
+</html>

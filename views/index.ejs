@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href='https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css' rel="stylesheet">
+
+<title>CRUD</title>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<a href="/create" class="btn btn-primary mt-4">
+<i class="bx bx-plus"></i> Nuevo
+</a>
+
+<table class="table table-bordered mt-4 text-center">
+
+<thead class="table-dark">
+
+<tr>
+<th>ID</th>
+<th>USUARIO</th>
+<th>ROL</th>
+<th>ACCIONES</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<% results.forEach((user)=>{ %>
+
+<tr>
+
+<td><%= user.id %></td>
+<td><%= user.user %></td>
+<td><%= user.rol %></td>
+
+<td>
+
+<a href="/edit/<%= user.id %>" class="btn btn-info btn-sm">
+Editar
+</a>
+
+<a href="/delete/<%= user.id %>" class="btn btn-danger btn-sm">
+Borrar
+</a>
+
+</td>
+
+</tr>
+
+<% }) %>
+
+</tbody>
+
+</table>
+
+</div>
+
+</body>
+</html>
